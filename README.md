@@ -32,35 +32,27 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h3 align="center">🏙️ CivicPulse</h3>
-<p align="center">Smart civic issue reporting and resolution platform</p>
-<p align="center"><code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code> <code>TypeScript</code> <code>Docker</code></p>
-<ul><li>Citizen, Admin and Worker portals</li><li>JWT + RBAC security</li><li>Event-driven notifications</li><li>42 automated tests</li></ul>
-<p align="center"><a href="https://github.com/AIGautam/CivicPulse"><img src="https://img.shields.io/badge/Source_Code-0f172a?style=for-the-badge&logo=github" alt="Code"/></a> <a href="https://civicpulse-fien.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=rocket&logoColor=white" alt="Live demo"/></a></p>
+<td width="50%" align="center">
+<a href="https://civicpulse-fien.onrender.com/"><img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/p-civic.svg" width="100%" alt="CivicPulse: civic issue platform with Spring Boot, React, PostgreSQL, JWT and RBAC"/></a>
+<br/>
+<a href="https://civicpulse-fien.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=rocket&logoColor=white" alt="Live Demo"/></a> <a href="https://github.com/AIGautam/CivicPulse"><img src="https://img.shields.io/badge/Source_Code-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
 </td>
-<td width="50%" valign="top">
-<h3 align="center">💳 Billing Software</h3>
-<p align="center">Full-stack billing for categories, items and orders</p>
-<p align="center"><code>Java</code> <code>Spring Security</code> <code>MySQL</code> <code>React</code> <code>Docker</code></p>
-<ul><li>JWT-secured REST APIs</li><li>Image upload</li><li>Tax calculation</li><li>JUnit + Mockito testing</li></ul>
-<p align="center"><a href="https://github.com/AIGautam/Billing_Software_System"><img src="https://img.shields.io/badge/Source_Code-0f172a?style=for-the-badge&logo=github" alt="Code"/></a> <a href="http://52.62.111.84/"><img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=rocket&logoColor=white" alt="Live demo"/></a></p>
+<td width="50%" align="center">
+<a href="http://52.62.111.84/"><img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/p-billing.svg" width="100%" alt="Billing Software: Spring Boot, React, MySQL, JWT, Docker"/></a>
+<br/>
+<a href="http://52.62.111.84/"><img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=rocket&logoColor=white" alt="Live Demo"/></a> <a href="https://github.com/AIGautam/Billing_Software_System"><img src="https://img.shields.io/badge/Source_Code-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<h3 align="center">🛒 ShopX</h3>
-<p align="center">Modern retail platform, built in a team of 3</p>
-<p align="center"><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code> <code>Stripe</code></p>
-<ul><li>Product filtering and dynamic cart</li><li>Order-tracking dashboard</li><li>Stripe payments</li><li>JWT authentication</li></ul>
-<p align="center"><a href="https://github.com/AIGautam/ShopX"><img src="https://img.shields.io/badge/Source_Code-0f172a?style=for-the-badge&logo=github" alt="Code"/></a> <a href="https://shopx-mf2i.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=rocket&logoColor=white" alt="Live demo"/></a></p>
+<td width="50%" align="center">
+<a href="https://shopx-mf2i.onrender.com/"><img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/p-shopx.svg" width="100%" alt="ShopX: MERN e-commerce with Stripe, team of 3"/></a>
+<br/>
+<a href="https://shopx-mf2i.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=rocket&logoColor=white" alt="Live Demo"/></a> <a href="https://github.com/AIGautam/ShopX"><img src="https://img.shields.io/badge/Source_Code-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
 </td>
-<td width="50%" valign="top">
-<h3 align="center">🇮🇳 Bharat Darpan</h3>
-<p align="center">Showcase of India's cultural heritage</p>
-<p align="center"><code>React</code> <code>UI/UX</code></p>
-<ul><li>Built for Smart India Hackathon 2024</li><li>Interactive, responsive design</li><li>Regional storytelling</li></ul>
-<p align="center"><a href="https://bharatdarpan.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=rocket&logoColor=white" alt="Live demo"/></a></p>
+<td width="50%" align="center">
+<a href="https://bharatdarpan.netlify.app/"><img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/p-darpan.svg" width="100%" alt="Bharat Darpan: cultural heritage platform, Smart India Hackathon 2024"/></a>
+<br/>
+<a href="https://bharatdarpan.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=rocket&logoColor=white" alt="Live Demo"/></a>
 </td>
 </tr>
 </table>
