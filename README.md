@@ -61,28 +61,20 @@
 
 ## 🧭 My Journey
 
-```mermaid
-timeline
-    title Learning, building, shipping
-    2023 : AWS Intern at Ramraj Technology Solutions
-    2024 : Java Intern at Ramraj Technology Solutions : Smart India Hackathon
-    2026 : B.Tech CSE (AI/ML)
-```
+<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/journey.svg" width="100%" alt="Journey: B.Tech CSE (AI/ML) from 2022 to 2026, AWS Intern 2023, Java Intern and Smart India Hackathon 2024, now open to SDE, Java Backend and Full Stack roles"/>
 
 <img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/divider.svg" width="100%" alt=""/>
 
 ## 🏆 Certifications & Achievements
 
+<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/awards.svg" width="100%" alt="Certifications: Oracle OCI Foundations, Microsoft AZ-900, Salesforce Agentforce Specialist, Infosys DSA in Java. 450+ DSA problems, 3 star CodeChef, GfG 160, SIH 2024, Shaastra 2024"/>
+
 <div align="center">
 
-[![Oracle](https://img.shields.io/badge/Oracle-OCI_Foundations-F80000?style=for-the-badge)](https://www.linkedin.com/feed/update/urn:li:activity:7299275456036421632/)
-[![Azure](https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge)](https://www.linkedin.com/feed/update/urn:li:activity:7313240519378104320/)
-[![Salesforce](https://img.shields.io/badge/Salesforce-Agentforce_Specialist-00A1E0?style=for-the-badge)](https://www.linkedin.com/posts/gautam-kumar-50773b264_salesforce-agentforce-trailhead-share-7385358889124298752-tW3h/)
-[![Infosys](https://img.shields.io/badge/Infosys-DSA_in_Java-007CC3?style=for-the-badge)](https://www.linkedin.com/feed/update/urn:li:activity:7226679246989971456/)
-
-| 🧩 450+ | ⭐ 3⭐ | 📚 GfG 160 | 🇮🇳 SIH | 🏁 Shaastra |
-|:---:|:---:|:---:|:---:|:---:|
-| DSA problems | CodeChef | 22-week DSA course | 2024 participant | 2024, IIT Madras |
+<a href="https://www.linkedin.com/feed/update/urn:li:activity:7299275456036421632/"><img src="https://img.shields.io/badge/Verify-Oracle-F80000?style=for-the-badge" alt="Verify Oracle"/></a>
+<a href="https://www.linkedin.com/feed/update/urn:li:activity:7313240519378104320/"><img src="https://img.shields.io/badge/Verify-Azure-0078D4?style=for-the-badge" alt="Verify Azure"/></a>
+<a href="https://www.linkedin.com/posts/gautam-kumar-50773b264_salesforce-agentforce-trailhead-share-7385358889124298752-tW3h/"><img src="https://img.shields.io/badge/Verify-Salesforce-00A1E0?style=for-the-badge" alt="Verify Salesforce"/></a>
+<a href="https://www.linkedin.com/feed/update/urn:li:activity:7226679246989971456/"><img src="https://img.shields.io/badge/Verify-Infosys-7c3aed?style=for-the-badge" alt="Verify Infosys"/></a>
 
 </div>
 
@@ -90,21 +82,15 @@ timeline
 
 ## 📊 GitHub Analytics
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AIGautam&show_icons=true&theme=tokyonight&hide_border=true" alt="Stats"/>
-<img height="170" src="https://streak-stats.demolab.com/?user=AIGautam&theme=tokyonight&hide_border=true" alt="Streak"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AIGautam&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AIGautam&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/analytics.svg" width="100%" alt="GitHub code activity"/>
 
 <div align="center">
 
-### 💡 "Building scalable software and AI-powered solutions one commit at a time."
-
-**⭐ Like my work? Star a repository and let's connect!**
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=AIGautam&show_icons=true&bg_color=0b1020&title_color=22d3ee&text_color=e2e8f0&icon_color=e879f9&hide_border=true" alt="GitHub stats"/>
+<img height="180" src="https://streak-stats.demolab.com/?user=AIGautam&background=0B1020&ring=A855F7&fire=FBBF24&currStreakLabel=22D3EE&sideLabels=E2E8F0&sideNums=E2E8F0&currStreakNum=E2E8F0&dates=94A3B8&hide_border=true" alt="Streak"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AIGautam&layout=compact&bg_color=0b1020&title_color=22d3ee&text_color=e2e8f0&icon_color=e879f9&hide_border=true" alt="Top languages"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AIGautam&bg_color=0b1020&color=e2e8f0&line=a855f7&point=22d3ee&area=true&area_color=7c3aed&hide_border=true" alt="Activity graph"/>
 
 </div>
+
+<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/footer.svg" width="100%" alt="Open to SDE, Java Backend and Full Stack roles. Email kumargautam.gk0101@gmail.com"/>
