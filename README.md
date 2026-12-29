@@ -18,16 +18,7 @@
 
 ## 🧑‍💻 About Me
 
-<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding"/>
-
-- 🔭 Building full stack apps with **Spring Boot + React**
-- 🔐 I care about **secure APIs**: Spring Security, JWT, RBAC
-- 🤖 Exploring **Gen AI** with LLM APIs and prompt engineering
-- 📐 Sharpening **System Design** and scalable architecture
-- 🎓 B.Tech CSE (AI/ML), 2022 – 2026, CGPA **8.12**
-- 💼 Open to **SDE / Java Backend / Full Stack** roles
-
-<br clear="right"/>
+<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/about.svg" width="100%" alt="About Me: Full stack apps with Spring Boot and React, secure APIs, Gen AI, System Design, B.Tech CSE (AI/ML), open to SDE, Java Backend and Full Stack roles"/>
 
 <img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/divider.svg" width="100%" alt=""/>
 
