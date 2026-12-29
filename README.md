@@ -1,169 +1,127 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/Black%20and%20White%20Simple%20Art%20Director%20LinkedIn%20Banner%20(3).png" width="100%" alt="Gautam Kumar banner" />
+<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/banner.svg" width="100%" alt="Gautam Kumar - Full Stack Developer"/>
 
-# Hi 👋, I'm Gautam Kumar
+<br/><br/>
 
-### 🚀 Software Engineer | Full Stack Developer (MERN + Spring Boot) | Gen AI Enthusiast
+<a href="https://linkedin.com/in/gautam-kumar-50773b264/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:kumargautam.gk0101@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://leetcode.com/Gautam__08/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://www.codechef.com/users/gautam0039"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/></a>
+<a href="https://auth.geeksforgeeks.org/user/kumargaut2ihi/"><img src="https://img.shields.io/badge/GfG-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GfG"/></a>
 
-📍 Hyderabad, India
-
-<img src="https://komarev.com/ghpvc/?username=AIGautam&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=AIGautam&label=Profile%20Views&color=7c3aed&style=flat-square" alt="Profile views"/>
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/divider.svg" width="100%" alt=""/>
 
-<img align="right" alt="coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+## 🧑‍💻 About Me
 
-# 👨‍💻 About Me
+<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding"/>
 
-✨ Java Full Stack Developer building end-to-end applications with Spring Boot, React and TypeScript.
-
-🔐 Hands-on with secure REST APIs using Spring Security, JWT and RBAC.
-
-🧠 Gen AI Enthusiast working with LLM APIs (Claude / OpenAI) and prompt engineering.
-
-🎓 B.Tech in Computer Science & Engineering (AI/ML), 2022 – 2026, CGPA 8.12
-
-🔥 Solved 450+ DSA problems across coding platforms.
-
-💼 Open to **Software Engineer**, **Java Backend Developer** and **Full Stack Developer** roles.
-
-📫 Reach me at **kumargautam.gk0101@gmail.com**
+- 🔭 Building full stack apps with **Spring Boot + React**
+- 🔐 I care about **secure APIs**: Spring Security, JWT, RBAC
+- 🤖 Exploring **Gen AI** with LLM APIs and prompt engineering
+- 📐 Sharpening **System Design** and scalable architecture
+- 🎓 B.Tech CSE (AI/ML), 2022 – 2026, CGPA **8.12**
+- 💼 Open to **SDE / Java Backend / Full Stack** roles
 
 <br clear="right"/>
 
----
+<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/divider.svg" width="100%" alt=""/>
 
-# 🚀 Tech Stack
+## ⚡ Tech Universe
+
+<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/tech.svg" width="100%" alt="Java, Spring Boot, Node.js, React, TypeScript, MySQL, PostgreSQL, MongoDB, Docker, AWS, Azure and more"/>
+
+<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/divider.svg" width="100%" alt=""/>
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🏙️ CivicPulse</h3>
+<p align="center">Smart civic issue reporting and resolution platform</p>
+<p align="center"><code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code> <code>TypeScript</code> <code>Docker</code></p>
+<ul><li>Citizen, Admin and Worker portals</li><li>JWT + RBAC security</li><li>Event-driven notifications</li><li>42 automated tests</li></ul>
+<p align="center"><a href="https://github.com/AIGautam/CivicPulse"><img src="https://img.shields.io/badge/Source_Code-0f172a?style=for-the-badge&logo=github" alt="Code"/></a> <a href="https://civicpulse-fien.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=rocket&logoColor=white" alt="Live demo"/></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">💳 Billing Software</h3>
+<p align="center">Full-stack billing for categories, items and orders</p>
+<p align="center"><code>Java</code> <code>Spring Security</code> <code>MySQL</code> <code>React</code> <code>Docker</code></p>
+<ul><li>JWT-secured REST APIs</li><li>Image upload</li><li>Tax calculation</li><li>JUnit + Mockito testing</li></ul>
+<p align="center"><a href="https://github.com/AIGautam/Billing_Software_System"><img src="https://img.shields.io/badge/Source_Code-0f172a?style=for-the-badge&logo=github" alt="Code"/></a> <a href="http://52.62.111.84/"><img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=rocket&logoColor=white" alt="Live demo"/></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🛒 ShopX</h3>
+<p align="center">Modern retail platform, built in a team of 3</p>
+<p align="center"><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code> <code>Stripe</code></p>
+<ul><li>Product filtering and dynamic cart</li><li>Order-tracking dashboard</li><li>Stripe payments</li><li>JWT authentication</li></ul>
+<p align="center"><a href="https://github.com/AIGautam/ShopX"><img src="https://img.shields.io/badge/Source_Code-0f172a?style=for-the-badge&logo=github" alt="Code"/></a> <a href="https://shopx-mf2i.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=rocket&logoColor=white" alt="Live demo"/></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🇮🇳 Bharat Darpan</h3>
+<p align="center">Showcase of India's cultural heritage</p>
+<p align="center"><code>React</code> <code>UI/UX</code></p>
+<ul><li>Built for Smart India Hackathon 2024</li><li>Interactive, responsive design</li><li>Regional storytelling</li></ul>
+<p align="center"><a href="https://bharatdarpan.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=rocket&logoColor=white" alt="Live demo"/></a></p>
+</td>
+</tr>
+</table>
+
+<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/divider.svg" width="100%" alt=""/>
+
+## 🧭 My Journey
+
+```mermaid
+timeline
+    title Learning, building, shipping
+    2023 : AWS Intern at Ramraj Technology Solutions
+    2024 : Java Intern at Ramraj Technology Solutions : Smart India Hackathon
+    2026 : B.Tech CSE (AI/ML)
+```
+
+<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/divider.svg" width="100%" alt=""/>
+
+## 🏆 Certifications & Achievements
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,python,spring,hibernate,nodejs,express,react,angular,nextjs,tailwind,vite,html,css,mysql,postgres,mongodb,docker,kubernetes,aws,azure,githubactions,maven,git,github,postman,idea,vscode&perline=10" alt="Tech stack icons" />
+[![Oracle](https://img.shields.io/badge/Oracle-OCI_Foundations-F80000?style=for-the-badge)](https://www.linkedin.com/feed/update/urn:li:activity:7299275456036421632/)
+[![Azure](https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge)](https://www.linkedin.com/feed/update/urn:li:activity:7313240519378104320/)
+[![Salesforce](https://img.shields.io/badge/Salesforce-Agentforce_Specialist-00A1E0?style=for-the-badge)](https://www.linkedin.com/posts/gautam-kumar-50773b264_salesforce-agentforce-trailhead-share-7385358889124298752-tW3h/)
+[![Infosys](https://img.shields.io/badge/Infosys-DSA_in_Java-007CC3?style=for-the-badge)](https://www.linkedin.com/feed/update/urn:li:activity:7226679246989971456/)
+
+| 🧩 450+ | ⭐ 3⭐ | 📚 GfG 160 | 🇮🇳 SIH | 🏁 Shaastra |
+|:---:|:---:|:---:|:---:|:---:|
+| DSA problems | CodeChef | 22-week DSA course | 2024 participant | 2024, IIT Madras |
 
 </div>
 
-| Area | Skills |
-|---|---|
-| **Backend** | Spring Boot, Spring MVC, Spring Data JPA, Spring Security, Hibernate, Node.js, Express.js, REST APIs, JWT, RBAC, OAuth2 |
-| **Frontend** | React.js, Angular, Next.js, Tailwind CSS, Axios, React Router, Vite |
-| **Databases** | MySQL, PostgreSQL, MongoDB, Flyway |
-| **AI & Automation** | LLM API Integration, Prompt Engineering, Generative AI, Workflow Automation |
-| **Testing** | JUnit, Mockito, Postman, Swagger/OpenAPI, Unit & Integration Testing |
-| **DevOps & Cloud** | Docker, Docker Compose, Kubernetes (basics), GitHub Actions, AWS (EC2, S3, IAM), Azure, OCI, Render |
-| **System Design** | HLD & LLD, Caching, Load Balancing, Schema Design & Indexing, Event-Driven Architecture, Microservices (basics) |
-| **Payments** | Stripe, Razorpay |
+<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/divider.svg" width="100%" alt=""/>
 
----
-
-# 🔥 Featured Projects
-
-## 🏙️ CivicPulse – Smart Civic Issue Reporting & Resolution Platform
-
-**Java 21 · Spring Boot · Spring Security · PostgreSQL · Flyway · React · TypeScript · Docker**
-
-[💻 Code](https://github.com/AIGautam/CivicPulse) · [🌐 Live Demo](https://civicpulse-fien.onrender.com/)
-
-✅ Role-based Citizen, Admin and Worker portals with ownership checks.
-
-✅ REST APIs secured with JWT, RBAC and BCrypt.
-
-✅ Validated issue workflow with event-driven notifications and activity logs.
-
-✅ Search, filtering, pagination, secure image uploads, maps and analytics dashboards.
-
-✅ 42 automated tests with JUnit and Mockito.
-
-## 💳 Billing Software System
-
-**Java · Spring Boot · Spring Security · Spring Data JPA · MySQL · React · Docker**
-
-[💻 Code](https://github.com/AIGautam/Billing_Software_System) · [🌐 Live Demo](http://52.62.111.84/)
-
-✅ Full-stack management of categories, items and orders.
-
-✅ Layered REST APIs secured with JWT and Spring Security.
-
-✅ Image upload, tax calculation and exception handling.
-
-✅ Tested with JUnit, Mockito and Postman; containerized with Docker.
-
-## 🛒 ShopX – Modern Retail Web Platform (Team Project)
-
-**MongoDB · Express.js · React · Node.js · Stripe**
-
-[💻 Code](https://github.com/AIGautam/ShopX) · [🌐 Live Demo](https://shopx-mf2i.onrender.com/)
-
-✅ Product filtering, dynamic cart and order-tracking dashboard.
-
-✅ JWT authentication and secure Stripe payments.
-
-✅ Built in a 3-member team and deployed on Render.
-
-## 🇮🇳 Bharat Darpan
-
-**React.js · UI/UX** · Smart India Hackathon 2024
-
-[🌐 Live Demo](https://bharatdarpan.netlify.app/)
-
-✅ Interactive, responsive platform showcasing India’s cultural heritage and regional storytelling.
-
----
-
-# 💼 Internship Experience
-
-**Java Intern** · Ramraj Technology Solutions Pvt. Ltd., Bhopal · *Jul 2024 – Aug 2024*
-- Developed modular Core Java backend logic using OOP and Collections.
-- Improved reliability with exception handling and input validation.
-
-**AWS Intern** · Ramraj Technology Solutions Pvt. Ltd., Bhopal · *Jul 2023 – Aug 2023*
-- Configured Amazon EC2 and S3 with least-privilege IAM access.
-
----
-
-# 🏆 Certifications & Achievements
-
-- ☁️ [Oracle Cloud Infrastructure 2024 Certified Foundations Associate](https://www.linkedin.com/feed/update/urn:li:activity:7299275456036421632/)
-- ☁️ [Microsoft Certified: Azure Fundamentals (AZ-900)](https://www.linkedin.com/feed/update/urn:li:activity:7313240519378104320/)
-- 🤖 [Salesforce Certified Agentforce Specialist](https://www.linkedin.com/posts/gautam-kumar-50773b264_salesforce-agentforce-trailhead-share-7385358889124298752-tW3h/)
-- 📘 [Data Structures and Algorithms (Java) – Infosys Springboard](https://www.linkedin.com/feed/update/urn:li:activity:7226679246989971456/)
-- 🧩 GfG 160 – completed GeeksforGeeks' 22-week DSA course
-- ⭐ 3⭐ Coder at CodeChef
-- 🇮🇳 Smart India Hackathon (SIH) 2024 participant
-- 🏁 Shaastra Programming Contest 2024 participant (IIT Madras, with CodeChef and Unstop)
-
----
-
-# 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AIGautam&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-<img height="170" src="https://streak-stats.demolab.com/?user=AIGautam&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AIGautam&show_icons=true&theme=tokyonight&hide_border=true" alt="Stats"/>
+<img height="170" src="https://streak-stats.demolab.com/?user=AIGautam&theme=tokyonight&hide_border=true" alt="Streak"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AIGautam&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AIGautam&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
 
 </div>
 
----
-
-# 🤝 Connect With Me
+<img src="https://raw.githubusercontent.com/AIGautam/AIGautam/main/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
-<a href="mailto:kumargautam.gk0101@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-<a href="https://linkedin.com/in/gautam-kumar-50773b264/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/AIGautam"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://leetcode.com/Gautam__08/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-<a href="https://www.codechef.com/users/gautam0039"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/></a>
-<a href="https://auth.geeksforgeeks.org/user/kumargaut2ihi/"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
+### 💡 "Building scalable software and AI-powered solutions one commit at a time."
 
-</div>
-
----
-
-<div align="center">
-
-### 🚀 "Building scalable software and AI-powered solutions one commit at a time."
+**⭐ Like my work? Star a repository and let's connect!**
 
 </div>
